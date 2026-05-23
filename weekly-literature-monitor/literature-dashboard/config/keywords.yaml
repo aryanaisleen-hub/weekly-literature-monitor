@@ -1,0 +1,82 @@
+time_windows:
+  default_days: 14
+  options: [7, 14, 30]
+
+journals_whitelist:
+  - Atmospheric Chemistry and Physics
+  - Environmental Science & Technology
+  - Science of the Total Environment
+  - Atmospheric Environment
+  - Aerosol and Air Quality Research
+  - Journal of Geophysical Research: Atmospheres
+  - npj Climate and Atmospheric Science
+  - Nature Geoscience
+  - Environmental Research Letters
+
+query_groups:
+  region:
+    - Tibetan Plateau
+    - western Tibetan Plateau
+    - Ngari
+    - Ali Prefecture
+    - Himalaya
+  aerosol:
+    - PM1
+    - NR-PM1
+    - organic aerosol
+    - sulfate
+    - nitrate
+    - ammonium
+    - black carbon
+  process:
+    - biomass burning
+    - wildfire plume
+    - South Asia transport
+    - long-range transport
+    - secondary aerosol formation
+    - photochemical aging
+    - atmospheric oxidation capacity
+    - Ox
+    - O3
+
+tags:
+  Tibetan Plateau: ["Tibetan Plateau", "Qinghai-Tibet Plateau", "TP aerosol"]
+  western Tibetan Plateau: ["western Tibetan Plateau", "west Tibetan Plateau"]
+  Ngari: ["Ngari", "Ali Prefecture", "Shiquanhe"]
+  PM1 / NR-PM1: ["PM1", "NR-PM1", "submicron aerosol"]
+  organic aerosol: ["organic aerosol", "OA", "Org", "oxygenated organic aerosol"]
+  sulfate: ["sulfate", "sulphate", "SO4"]
+  nitrate: ["nitrate", "NO3"]
+  ammonium: ["ammonium", "NH4"]
+  black carbon: ["black carbon", "BC", "eBC"]
+  biomass burning: ["biomass burning", "BB", "levoglucosan"]
+  wildfire plume: ["wildfire plume", "forest fire", "wildfire smoke"]
+  South Asia transport: ["South Asia", "Indian subcontinent", "monsoon transport"]
+  secondary aerosol formation: ["secondary aerosol", "secondary formation", "SOA"]
+  photochemical aging: ["photochemical aging", "photooxidation", "aging"]
+  atmospheric oxidation capacity: ["atmospheric oxidation capacity", "oxidation capacity", "oxidative potential"]
+  Ox / O3: ["Ox", "O3", "ozone"]
+
+recommended_sections:
+  Introduction:
+    - Tibetan Plateau
+    - South Asia transport
+    - atmospheric oxidation capacity
+  "3.1":
+    - PM1 / NR-PM1
+    - organic aerosol
+    - sulfate
+    - nitrate
+    - ammonium
+    - black carbon
+  "3.3":
+    - biomass burning
+    - wildfire plume
+  "3.4":
+    - secondary aerosol formation
+    - photochemical aging
+    - Ox / O3
+  Discussion:
+    - western Tibetan Plateau
+    - Ngari
+    - South Asia transport

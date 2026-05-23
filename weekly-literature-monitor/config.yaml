@@ -1,0 +1,48 @@
+lookback_days: 14
+max_results_per_source: 30
+
+keywords:
+  - Tibetan Plateau aerosol
+  - western Tibetan Plateau PM1
+  - Ngari aerosol
+  - Qinghai-Tibet Plateau atmospheric aerosol
+  - NR-PM1 chemical composition
+  - submicron aerosol chemical composition
+  - biomass burning aerosol Tibetan Plateau
+  - wildfire plume aerosol
+  - South Asia transport Tibetan Plateau
+  - atmospheric oxidation capacity Tibetan Plateau
+  - photochemical aging organic aerosol
+  - secondary aerosol formation
+  - oxygenated organic aerosol
+  - sulfate aerosol high altitude
+  - Ox O3 aerosol Tibetan Plateau
+
+must_include_any:
+  - aerosol
+  - PM1
+  - organic aerosol
+  - sulfate
+  - biomass burning
+  - wildfire
+  - Tibetan Plateau
+  - atmospheric oxidation
+  - photochemical aging
+
+journals:
+  - Atmospheric Chemistry and Physics
+  - Environmental Science & Technology
+  - Science of the Total Environment
+  - Atmospheric Environment
+  - Journal of Geophysical Research: Atmospheres
+  - npj Climate and Atmospheric Science
+  - Aerosol and Air Quality Research
+  - Atmospheric Research
+  - Environmental Pollution
+  - Geophysical Research Letters
+
+exclude_keywords:
+  - indoor
+  - medical aerosol
+  - virus aerosol
+  - dental aerosol

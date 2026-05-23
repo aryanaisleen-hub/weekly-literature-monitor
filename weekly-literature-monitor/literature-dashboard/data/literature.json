@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-05-23T00:00:00.000Z",
+  "days": 14,
+  "items": [
+    {
+      "id": "sample-tibetan-plateau-aerosol",
+      "title": "Sample record: Tibetan Plateau submicron aerosol chemistry and transport",
+      "authors": ["Example Author", "Research Team"],
+      "journal": "Atmospheric Chemistry and Physics",
+      "publicationDate": "2026-05-20",
+      "doi": "10.0000/example",
+      "abstract": "This placeholder record demonstrates how the dashboard displays PM1 chemical composition, long-range transport, and secondary aerosol formation studies.",
+      "aiSummary": {
+        "researchQuestion": "示例：研究青藏高原背景站 PM1 化学组成及污染输入过程。",
+        "dataMethods": "示例：结合在线气溶胶组分观测、气象资料和后向轨迹分析。",
+        "keyFindings": "示例：污染羽流期间有机气溶胶和硫酸盐升高，指示区域输送与二次生成共同作用。",
+        "relationToAcp": "可作为阿里地区季风前污染输入和二次生成讨论的背景文献。",
+        "recommendedSection": "Introduction"
+      },
+      "relevanceScore": 86,
+      "tags": ["Tibetan Plateau", "PM1 / NR-PM1", "South Asia transport", "secondary aerosol formation"],
+      "recommendedSection": "Introduction",
+      "link": "https://doi.org/10.0000/example",
+      "source": "sample",
+      "status": "read later"
+    }
+  ]
+}
